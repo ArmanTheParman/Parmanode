@@ -70,7 +70,7 @@ echo -e "$debugstatus
 #                                                                                      #
 #$green     add)    $orange            Add more Programs                                            #
 #                                                                                      #
-#$cyan     app or u)      $orange     Apps - Use Installed Programs                                # 
+#$cyan     app or u)      $orange     Apps - Use Installed Programs                                #
 #                                                                                      #
 #$red     remove)     $orange        Remove/Uninstall Programs                                    #
 #                                                                                      #
