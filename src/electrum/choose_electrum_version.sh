@@ -33,6 +33,7 @@ announce "Please enter the version you want."
 jump $enter_cont
 export electrum_version=$enter_cont
 export skip_verify="true"
+break
 ;;
 *)
 invalid
