@@ -70,7 +70,7 @@ echo -e "$debugstatus
 #                                                                                      #
 #$green     add)    $orange            Add more Programs                                            #
 #                                                                                      #
-#$cyan     u)            $orange      Use Installed Programs                                       #
+#$cyan     app or u)      $orange     Apps - Use Installed Programs                                # 
 #                                                                                      #
 #$red     remove)     $orange        Remove/Uninstall Programs                                    #
 #                                                                                      #
@@ -98,8 +98,6 @@ echo -e "$debugstatus
 "
 if [[ ! $announcements == off ]] ; then
 echo -e "
- Tip: combine u with the next menu options. eg, try ub for bitcoin menu
-
 $blinkon$red                   WARNING!! YOU DON'T HAVE ENOUGH BITCOIN $orange$blinkoff"
 fi
 
@@ -128,7 +126,7 @@ h|help)
 add|Add|ADD)
     menu_add
     ;;
-use|USE|Use|u|U)
+app|APP|App|ap|AP|use|USE|Use|u|U)
     menu_use
     ;;
 remove|REMOVE)

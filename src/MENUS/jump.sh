@@ -319,7 +319,7 @@ menu_remove
 invalid_flag=set
 ;;
 
-u|use|muse)
+app|APP|ap|AP|u|use|muse)
 menu_use
 invalid_flag=set
 ;;
