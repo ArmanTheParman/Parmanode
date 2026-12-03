@@ -1,5 +1,6 @@
 Next Version
      - Electrum menu version choice bug fix
+     - Electrs v0.12.1
 Version 3.70.14
      - LND v0.21.8
 Version 3.70.13
