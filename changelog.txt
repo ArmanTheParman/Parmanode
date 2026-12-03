@@ -1,6 +1,6 @@
-Next Version
+Version 3.70.15
      - Electrum menu version choice bug fix
-     - Electrs v0.12.1
+     - Electrs v0.12.1, then downgraded to 11.1 because new versions require Core 31+
 Version 3.70.14
      - LND v0.21.8
 Version 3.70.13
