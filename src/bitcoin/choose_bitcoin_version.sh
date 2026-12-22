@@ -23,12 +23,6 @@ $cyan
 
 $green
              c)     ${orange}Bitcoin Core 
-$yellow
-             k)     ${orange}Bitcoin Knots BIP110 $blue
-                    Maintained by Luke Dashjr
-$yellow
-          deis)     ${orange}Bitcoin Deis (forks Core client v28.1 with filter ordinals patch)$blue
-                    No longer maintained (for now) - please select with caution.
 $cyan
           info)     ${orange}Read how to compile yourself, and import the installation to Parmanode. You can come back to 
                     this menu after selecting this. 
@@ -36,7 +30,13 @@ $cyan
         import)     ${orange}IMPORT binaries you have compiled yourself (or previously downloaded without the help of the 
                     Parmanode install process). 'Binaries' refers to the executable files, eg bitcoind and 
                     bitcoin-qt, not the blockchain.
-                    
+$yellow
+          deis)     ${orange}Bitcoin Deis (forks Core client v28.1 with filter ordinals patch)$blue
+                    No longer maintained - please select with caution.
+$yellow
+             k)     ${orange}Bitcoin Knots BIP110 $blue
+                    Version has hard forked - NOT RECOMMENDED. Available here for backwards compatibility.
+                    Maintained by Luke Dashjr
 
 
 ########################################################################################################################
@@ -119,10 +119,6 @@ $cyan
      1)$orange     Pre-compiled Bitcoin KNOTS, v$knotsversion (syncs with BIP110 hard fork)
 $cyan
      2)$orange     Guided compile Bitcoin KNOTS, v$knotsversion (syncs with BIP110 hard fork)
-$cyan
-     3)$orange     Pre-compile Bitcoin KNOTS, v28.1, March 5, 2025, (Doesn't sync with BIP110 fork)
-$cyan
-     4)$orange     Guided compile Bitcoin KNOTS, v28.1, March 5, 2025, (Doesn't sync with BIP110 fork)
 
 
 ########################################################################################################################
@@ -160,25 +156,16 @@ case $choice in
 q|Q) exit 0 ;; p|P) return 1 ;; m|M) back2main ;;
 1|"")
 export bitcoin_compile="false" 
-version="$knotsmajor-knots" ; return 0 ;;
+version="$knotsmajor-knots" ; return 0
+;;
 2)
 export bitcoin_compile="true"
-export version="$knotsmajor-knots" ; return 0 ;;
-3|4)
-export knotsversion="28.1"
-export knotsdate="20250305"
-export knotsmajor="28.x"
-#probably redundant
-export knotstag="v${knotsversion}.knots${knotsdate}"
-export version="$knotsmajor-knots" ; 
-if [[ $choice == "3" ]] ; then export bitcoin_compile="false" ; else bitcoin_compile="true" ; fi
-return 0 ;;
-
+export version="$knotsmajor-knots" ; return 0 
+;;
 *)
 invalid ;;
 esac
 done
-
 
 # if Knots and Deis, function has already exited. For Core...
 debug
@@ -198,6 +185,8 @@ $cyan
           nospam)       ${orange}Compile (slower) Bitcoin CORE, v$version, (with FILTER-ORDINALS patch by Luke Dashjr)
 $cyan
             hfsp)       ${orange}Compile Bitcoin CORE v$version $red(with extra spam)$orange
+$cyan
+            change)     ${orange}Change the version numbers above manually
 
 $orange
 ########################################################################################################################
@@ -221,6 +210,14 @@ export core="true"
 
 case $choice in
 q|Q) exit 0 ;; p|P) return 1 ;; m|M) back2main ;;
+change)
+announce "Please enter the version number you want to use. It has to be in the exact format
+as the official Bitcoin Core releases. Eg. 29.3
+Then hit <enter>
+The version number will then appear in the menu before."
+export version="enter_cont"
+continue
+;;
 
 pre|"")
 debug
