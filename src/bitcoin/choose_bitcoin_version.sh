@@ -37,7 +37,7 @@ $yellow
              k)     ${orange}Bitcoin Knots BIP110 $blue
                     Version has hard forked - NOT RECOMMENDED. Available here for backwards compatibility.
                     Maintained by Luke Dashjr
-
+$orange
 
 ########################################################################################################################
 "
