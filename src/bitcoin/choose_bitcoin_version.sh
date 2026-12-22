@@ -217,7 +217,7 @@ announce "Please enter the version number you want to use. It has to be in the e
     Then hit <enter>
 
     The version number will then appear in the menu before."
-export version="enter_cont"
+export version="$enter_cont"
 continue
 ;;
 
