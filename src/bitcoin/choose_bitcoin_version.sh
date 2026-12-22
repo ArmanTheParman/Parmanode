@@ -212,9 +212,11 @@ case $choice in
 q|Q) exit 0 ;; p|P) return 1 ;; m|M) back2main ;;
 change)
 announce "Please enter the version number you want to use. It has to be in the exact format
-as the official Bitcoin Core releases. Eg. 29.3
-Then hit <enter>
-The version number will then appear in the menu before."
+    as the official Bitcoin Core releases. Eg. 29.3
+
+    Then hit <enter>
+
+    The version number will then appear in the menu before."
 export version="enter_cont"
 continue
 ;;
