@@ -10,24 +10,23 @@ if grep -q "cln-" $ic ; then announce "Can't install LND if you have CLN"  ; ret
 while true ; do 
 announce "which version of LND do you want?
 
-$cyan                             1)$orange           v0.18.5
+$cyan                             1)$green           v0.22.0
 
 $cyan                             2)$orange           v0.19.3
 
-$cyan                             3)$orange           v0.21.8
+$cyan                             3)$orange           v0.18.5
 "
-#$cyan                             3)$orange           v0.20.0
-#"
+
 lndchoice=$enter_cont
 #3)
 #export lndversion="v0.20.0-beta" ; break ;;
 case $lndchoice in
-1)
+3)
 export lndversion="v0.18.5-beta" ; break ;;
 2)
 export lndversion="v0.19.3-beta" ; break ;;
-3)
-export lndversion="v0.21.8-beta" ; break ;;
+1)
+export lndversion="v0.22.0-beta" ; break ;;
 *)
 invalid ;;
 esac

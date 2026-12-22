@@ -1,3 +1,6 @@
+Version 3.70.16
+     - v0.22.0
+     - Bitcoin manual version choice option
 Version 3.70.15
      - Electrum menu version choice bug fix
      - Electrs v0.12.1, then downgraded to 11.1 because new versions require Core 31+
